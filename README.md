@@ -1,2 +1,2 @@
 # SDLC Sync Demo
-Current Release: v1.0.0
+Current Release: v1.2.0
