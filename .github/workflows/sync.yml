@@ -28,4 +28,5 @@ jobs:
       - name: Run SDLC sync check
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: python3 scripts/real_github_sync.py
